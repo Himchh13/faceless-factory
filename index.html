@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Faceless Factory</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><strong>Faceless Factory</strong><nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
+<h1>Faceless Factory</h1>
+<p><span class="badge">Uses YouTube API Services</span></p>
+<p>Faceless Factory is a private, single-user publishing tool. It runs on its owner's own computer and manages
+exactly two YouTube channels that the owner created and owns:</p>
+<ul>
+<li><a href="https://www.youtube.com/channel/UC0CiDczKlPTpJF39tR7_APw">Unit Economics Club</a> (business case studies)</li>
+<li><a href="https://www.youtube.com/channel/UC1yVsZYANWPv1tKSwOAPrtw">Toolshed Zero</a> (AI and software tools explained)</li>
+</ul>
+<h2>What it does</h2>
+<ul>
+<li>Uploads the owner's own finished videos and Shorts to those channels as private with a scheduled publish time
+(<code>videos.insert</code>), then sets the thumbnail, captions and playlist.</li>
+<li>Marks every upload as containing altered or synthetic media and states AI use in the description.</li>
+<li>Reads YouTube Analytics for those two channels only, so the owner can see which videos work.</li>
+<li>Reads public video metadata (search, video and channel lists) for topic research.</li>
+</ul>
+<h2>What it does not do</h2>
+<ul>
+<li>It is not offered to other users. There are no accounts, sign-ups or customers.</li>
+<li>It does not access, store or process anyone else's YouTube data or channels.</li>
+<li>It does not download, re-upload or embed other creators' videos, and it does not post comments or engagement.</li>
+</ul>
+<h2>Sign-in</h2>
+<p>The owner authorizes each of the two channels once with Google OAuth 2.0 on their own computer. Access can be
+removed at any time at <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</p>
+<h2>Contact</h2>
+<p>Open an issue at <a href="https://github.com/Himchh13/faceless-factory/issues">github.com/Himchh13/faceless-factory/issues</a>.</p>
+<footer><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot;
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> &middot; <a href="https://policies.google.com/privacy">Google Privacy Policy</a></footer>
+</body></html>
